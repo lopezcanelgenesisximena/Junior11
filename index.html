@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Actividad 2 - Página con Texto, Imágenes y Enlaces</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      margin: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    p {
+      font-size: 18px;
+      color: #444;
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+    .contenedor {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .tarjeta {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+      width: 300px;
+      margin: 15px;
+      padding: 15px;
+      text-align: center;
+    }
+    img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: white;
+      background: #e74c3c;
+      padding: 10px 15px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    a:hover {
+      background: #c0392b;
+    }
+  </style>
+</head>
+<body>
+  <h1>Actividad 2: Autos y Motos</h1>
+
+  <p>
+    En esta página combiné texto, imágenes y enlaces aplicando estilos de CSS3.
+    Elegí un tema de autos y motos para que sea más personal y atractivo.
+  </p>
+
+  <div class="contenedor">
+    <div class="tarjeta">
+      <h2>Toyota Supra</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/2023_Toyota_Supra_%282%29.jpg/1200px-2023_Toyota_Supra_%282%29.jpg" alt="Toyota Supra">
+      <a href="https://es.wikipedia.org/wiki/Toyota_Supra" target="_blank">Ver más</a>
+    </div>
+
+    <div class="tarjeta">
+      <h2>Kawasaki Ninja</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvHhvkIilBLY9UpAXjpG5rsclLzdkajDBJLQ&s" alt="Kawasaki Ninja">
+      <a href="https://es.wikipedia.org/wiki/Kawasaki_Ninja" target="_blank">Ver más</a>
+    </div>
+  </div>
+</body>
+</html>
